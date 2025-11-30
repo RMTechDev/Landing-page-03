@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rami Abuadi - Web Developer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Open Sans', sans-serif; }
+    h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="container mx-auto flex justify-between items-center p-5">
+      <h1 class="text-2xl font-bold text-purple-700">Rami Abuadi</h1>
+      <nav>
+        <ul class="flex gap-5">
+          <li><a href="#about" class="hover:text-purple-500">About</a></li>
+          <li><a href="#projects" class="hover:text-purple-500">Projects</a></li>
+          <li><a href="#contact" class="hover:text-purple-500">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-purple-600 to-blue-500 text-white py-32 text-center">
+    <h2 class="text-4xl md:text-5xl font-bold mb-4">I Build High-Quality Web Projects</h2>
+    <p class="text-lg md:text-2xl mb-6">Check out my portfolio and open-source projects on GitHub</p>
+    <a href="https://github.com/yourusername" target="_blank" class="bg-white text-purple-700 font-bold px-6 py-3 rounded-lg hover:bg-gray-200 transition">View My GitHub</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto py-20 px-5 text-center md:text-left">
+    <h2 class="text-3xl font-bold mb-6 text-purple-700">About Me</h2>
+    <p class="mb-6 text-gray-700 max-w-2xl">
+      I’m a web developer specialized in landing pages, full-stack projects, and open-source contributions. 
+      I deliver fast, responsive, and modern web solutions that help businesses grow.
+    </p>
+    <div class="flex justify-center md:justify-start gap-6 flex-wrap">
+      <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-lg font-semibold">HTML</span>
+      <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-lg font-semibold">CSS</span>
+      <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-lg font-semibold">JavaScript</span>
+      <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-lg font-semibold">React</span>
+      <span class="px-4 py-2 bg-purple-100 text-purple-700 rounded-lg font-semibold">Node.js</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-gray-100 py-20 px-5">
+    <div class="container mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-12 text-purple-700">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Project Card 1 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Project One</h3>
+          <p class="mb-4 text-gray-600">A modern landing page built with HTML, CSS, and JavaScript.</p>
+          <a href="https://github.com/yourusername/project1" target="_blank" class="text-purple-700 font-bold hover:underline">View on GitHub</a>
+        </div>
+        <!-- Project Card 2 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Project Two</h3>
+          <p class="mb-4 text-gray-600">React web app with responsive design and smooth animations.</p>
+          <a href="https://github.com/yourusername/project2" target="_blank" class="text-purple-700 font-bold hover:underline">View on GitHub</a>
+        </div>
+        <!-- Project Card 3 -->
+        <div class="bg-white p-6 rounded-lg shadow hover:shadow-lg transition">
+          <h3 class="text-xl font-bold mb-2">Project Three</h3>
+          <p class="mb-4 text-gray-600">Open-source Node.js backend with API integrations.</p>
+          <a href="https://github.com/yourusername/project3" target="_blank" class="text-purple-700 font-bold hover:underline">View on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 text-center">
+    <h2 class="text-3xl font-bold mb-6 text-purple-700">Ready to Start Your Project?</h2>
+    <a href="#contact" class="bg-purple-700 text-white px-8 py-4 rounded-lg font-bold hover:bg-purple-800 transition">Contact Me</a>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-gray-100 py-20 px-5">
+    <div class="container mx-auto max-w-lg">
+      <h2 class="text-3xl font-bold mb-6 text-purple-700 text-center">Contact Me</h2>
+      <form class="bg-white p-6 rounded-lg shadow space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <textarea placeholder="Your Message" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+        <button type="submit" class="w-full bg-purple-700 text-white px-6 py-3 rounded-lg font-bold hover:bg-purple-800 transition">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white py-6 mt-12 shadow-inner">
+    <div class="container mx-auto text-center text-gray-600 space-x-4">
+      <a href="https://github.com/yourusername" target="_blank" class="hover:text-purple-700">GitHub</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" class="hover:text-purple-700">LinkedIn</a>
+      <a href="https://twitter.com/yourusername" target="_blank" class="hover:text-purple-700">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>
